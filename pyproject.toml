@@ -1,0 +1,9 @@
+[project]
+name = "mlff-asr"
+version = "0.1.0"
+dependencies = [
+    "torch",
+    "torchaudio",
+    "numpy",
+    "pyyaml"
+]
